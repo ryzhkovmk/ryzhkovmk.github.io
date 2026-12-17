@@ -1,0 +1,1191 @@
+{
+  "site": {
+    "name": "Mikhail Ryzhkov"
+  },
+  "nav": {
+    "about": "Обо мне",
+    "practice": "Практика",
+    "skills": "Навыки",
+    "work": "Работы",
+    "contact": "Контакты",
+    "mood": "Насмотренность",
+    "qualities": "Мой подход",
+    "socials": "Instagram",
+    "shorts": "Короткие видео",
+    "author": "Автор",
+    "projects": "Проекты",
+    "connect": "Связаться",
+    "selected": "Избранное",
+    "showcase": "07 — Видео и игра"
+  },
+  "hero": {
+    "eyebrow": "Портфолио · 2026",
+    "title1": "Михаил",
+    "title2": "Рыжков",
+    "lead": "Я AI-креатор и контент-продюсер. Создаю видео и музыку, разрабатываю визуальный стиль и цифровые продукты.",
+    "cta": "Смотреть работы",
+    "cta2": "Обо мне",
+    "card": {
+      "title": "Сейчас",
+      "text": "Ищу удалённую работу AI-креатором или контент-продюсером."
+    },
+    "highlights": [
+      {
+        "id": "wanderer",
+        "label": "просмотров",
+        "value": "20 млн+"
+      },
+      {
+        "id": "nepropal",
+        "label": "прослушиваний за год",
+        "value": "14,1 млн"
+      }
+    ]
+  },
+  "about": {
+    "label": "01 — Обо мне",
+    "title": "Как я стал AI-креатором",
+    "body": "Я из Владивостока. Контентом начал заниматься ещё на первом курсе ДВФУ, когда учился на врача. Уже тогда умел монтировать видео и работать в Figma. Полгода назад, на четвёртом курсе, я ушёл из медицины.",
+    "second": "Вёл соцсети Family Fitness и этнобазы «Золотая Орда». На фрилансе делал сайты и карточки товаров, оформлял меню и афиши, верстал каталог модульных домов.",
+    "third": "Сейчас развиваю AI-артиста nepropal и видеопроект The Blue Wanderer. Ещё я создал мини-приложение Date Randomizer и игру Fossil Loop.",
+    "pullquote": "Начинал с монтажа в CapCut. Сейчас с помощью ИИ могу управлять всем процессом создания контента — от идеи до публикации.",
+    "image": "assets/mono/installation.jpg"
+  },
+  "facts": [
+    {
+      "k": "22",
+      "v": "года",
+      "accent": false
+    },
+    {
+      "k": "3",
+      "v": "года в контенте",
+      "accent": true
+    },
+    {
+      "k": "1+",
+      "v": "год практики с ИИ",
+      "accent": true
+    },
+    {
+      "k": "B2",
+      "v": "английский",
+      "accent": false
+    },
+    {
+      "k": "4",
+      "v": "своих проекта",
+      "accent": false
+    }
+  ],
+  "practice": {
+    "label": "02 — Практика",
+    "title": "Что я делаю как AI-креатор",
+    "items": [
+      {
+        "n": "01",
+        "t": "Изображения и видео",
+        "d": "Подбираю свет и фактуру, задаю движение камеры и монтирую сцену.",
+        "anchor": "#shorts"
+      },
+      {
+        "n": "02",
+        "t": "Музыка",
+        "d": "Создаю треки и визуальный образ AI-артиста nepropal.",
+        "anchor": "#music"
+      },
+      {
+        "n": "03",
+        "t": "Сайты и приложения",
+        "d": "Проектирую интерфейсы и пишу код с помощью Codex.",
+        "anchor": "#randomizer"
+      },
+      {
+        "n": "04",
+        "t": "Дизайн",
+        "d": "Верстаю каталоги и меню, создаю афиши и карточки товаров.",
+        "anchor": "#commercial"
+      }
+    ]
+  },
+  "skills": {
+    "label": "03 — Навыки и инструменты",
+    "title": "Мои навыки и AI-инструменты",
+    "groups": [
+      {
+        "t": "Генеративные модели",
+        "items": [
+          "Выбор модели под задачу",
+          "Промпты для изображений и видео",
+          "Анимация персонажей и синхронизация губ",
+          "Генерация музыки и озвучки",
+          "After Effects и Premiere Pro через ИИ-агентов",
+          "3D в Blender с помощью агента",
+          "Обработка видео в Topaz"
+        ]
+      },
+      {
+        "t": "Монтаж и дизайн",
+        "items": [
+          "Figma",
+          "Illustrator",
+          "Photoshop — базово",
+          "CapCut"
+        ]
+      },
+      {
+        "t": "Графика и веб-дизайн",
+        "items": [
+          "Арт-дирекшн",
+          "Типографика",
+          "Сетки и вёрстка",
+          "Афиши и меню",
+          "Карточки товаров",
+          "Презентации"
+        ]
+      },
+      {
+        "t": "Продукт и код",
+        "items": [
+          "Telegram-боты",
+          "Мини-приложения",
+          "Сайты и интерфейсы",
+          "Прототипы",
+          "Codex",
+          "DeepSeek Harness"
+        ]
+      }
+    ]
+  },
+  "work": {
+    "label": "05 — Избранное",
+    "title": "Избранные работы",
+    "sub": "Музыка, видео, дизайн и цифровые продукты.",
+    "projects": [
+      {
+        "id": "nepropal",
+        "kind": "Музыкальный AI-проект",
+        "title": "nepropal",
+        "desc": "Создал ИИ-артиста, выпустил 11 релизов и оформил обложки.",
+        "image": "assets/mono/nepropal.jpg",
+        "anchor": "#nepropal",
+        "action": "Слушать треки"
+      },
+      {
+        "id": "wanderer",
+        "kind": "Визуальный проект",
+        "title": "The Blue Wanderer",
+        "desc": "Короткие видео о природе для международной аудитории. За первые 4,5 месяца ролики набрали больше 20 млн просмотров.",
+        "image": "assets/mono/wanderer.jpg",
+        "anchor": "#wanderer",
+        "action": "Смотреть видео"
+      },
+      {
+        "id": "randomizer",
+        "kind": "Telegram-продукт",
+        "title": "Свидание наугад",
+        "desc": "Придумал и запустил Date Randomizer в Telegram. Пара задаёт бюджет и вытягивает из банки записку с идеей для свидания.",
+        "image": "assets/mono/dates.jpg",
+        "anchor": "#randomizer",
+        "action": "Изучить приложение"
+      },
+      {
+        "id": "commercial",
+        "kind": "Работа с клиентами",
+        "title": "Печатный дизайн",
+        "desc": "Во Владивостоке работал с владелицей трёх заведений — «КофеМолка», «Кафема» и «Красота».",
+        "image": "assets/mono/print.jpg",
+        "detail": "Оформлял меню и афиши. Для других заказчиков делал карточки товаров для маркетплейсов и верстал каталог модульных домов."
+      }
+    ],
+    "tochka": {
+      "title": "Точка Банк",
+      "note": "Как показать банковскую карту в движении? Я сделал три CGI-этюда по собственной инициативе.",
+      "items": [
+        {
+          "label": "Seedance 2.5",
+          "src": "assets/video/tochka-01.mp4",
+          "poster": "assets/img/tochka-01.webp"
+        },
+        {
+          "label": "Seedance 2.5",
+          "src": "assets/video/tochka-02.mp4",
+          "poster": "assets/img/tochka-02.webp"
+        },
+        {
+          "label": "After Effects",
+          "src": "assets/video/tochka-03.mp4",
+          "poster": "assets/img/tochka-03.webp"
+        }
+      ],
+      "process": "Первые два ролика я сделал в Seedance 2.5. В одном показал фактуру карты крупным планом, в другом оживил героев на ней. Третий ролик собрал в After Effects."
+    },
+    "shorts": {
+      "title": "Короткие видео",
+      "groups": [
+        {
+          "label": "Мультфильмы",
+          "text": "Пять мультфильмов. Проверяю, как меняется шутка, если кот на секунду задержит взгляд или я чуть раньше сменю кадр.",
+          "items": [
+            {
+              "cap": "Фотофиниш",
+              "src": "assets/shorts/toon-1.mp4",
+              "seconds": 10
+            },
+            {
+              "cap": "Будь здоров!",
+              "src": "assets/shorts/toon-2.mp4",
+              "seconds": 10
+            },
+            {
+              "cap": "Пузырь",
+              "src": "assets/shorts/toon-3.mp4",
+              "seconds": 10
+            },
+            {
+              "cap": "Джекпот",
+              "src": "assets/shorts/toon-4.mp4",
+              "seconds": 10
+            },
+            {
+              "cap": "Звёздный ритм",
+              "src": "assets/shorts/toon-5.mp4",
+              "seconds": 20
+            }
+          ]
+        },
+        {
+          "label": "AI-ролики",
+          "text": "Эксперименты с формой и движением. Синий цвет становится цветком, апельсин превращается в планету, а буква оживает.",
+          "items": [
+            {
+              "cap": "Оттенок синего",
+              "src": "assets/shorts/study-1.mp4",
+              "seconds": 22
+            },
+            {
+              "cap": "Playerok",
+              "src": "assets/shorts/study-2.mp4",
+              "seconds": 16
+            },
+            {
+              "cap": "I miss you",
+              "src": "assets/shorts/study-3.mp4",
+              "seconds": 27
+            },
+            {
+              "cap": "Запись к врачу",
+              "src": "assets/shorts/study-4.mp4",
+              "seconds": 18
+            },
+            {
+              "cap": "Планета-апельсин",
+              "src": "assets/shorts/study-5.mp4",
+              "seconds": 10
+            },
+            {
+              "cap": "Красный шарик",
+              "src": "assets/shorts/study-6.mp4",
+              "seconds": 12
+            }
+          ]
+        }
+      ]
+    },
+    "game": {
+      "label": "Браузерная игра",
+      "title": "Fossil Loop",
+      "lead": "Я создал браузерную игру о раскопках. Игрок обводит находки петлёй. Чем точнее контур, тем меньше уходит верёвки.",
+      "detail": "Сначала придумал, как управлять петлёй одним движением мыши или пальца. Затем написал сюжет, разработал испытания и с помощью ИИ создал графику для игры.",
+      "clip": {
+        "src": "assets/shorts/loop.mp4",
+        "cap": "Fossil Loop · Игровой процесс",
+        "seconds": 20,
+        "portrait": "assets/shorts/loop-tall.mp4"
+      },
+      "action": "Смотреть геймплей",
+      "scope": [
+        [
+          "6",
+          "скелетов",
+          "Из найденных костей игрок собирает экспонаты для музея, от тираннозавра до анкилозавра."
+        ],
+        [
+          "10",
+          "испытаний",
+          "Для перерывов между раскопками я придумал десять мини-игр. В «Эхе лотосов» игрок повторяет мелодию на стеклянных цветах."
+        ],
+        [
+          "2",
+          "языка",
+          "С русского на английский и обратно можно переключиться в меню паузы без перезапуска игры."
+        ]
+      ],
+      "process": "Как я создавал игру",
+      "steps": [
+        {
+          "title": "Поиск стиля",
+          "text": "Сгенерировал два эскиза одного раскопа. Сравнил рисованный и объёмный варианты и выбрал рельефный грунт с тенями по краям костей.",
+          "images": [
+            {
+              "src": "assets/fossil/a-3d.webp",
+              "cap": "Объёмный эскиз раскопа"
+            },
+            {
+              "src": "assets/fossil/b-2d.webp",
+              "cap": "Рисованный эскиз раскопа"
+            }
+          ],
+          "thumb": "assets/fossil/a-3d-thumb.webp"
+        },
+        {
+          "title": "Механика петли",
+          "text": "Ограничил длину верёвки, чтобы игрок решал, стоит ли захватывать две находки за раз. На зеркальном уровне вторая петля повторяет первую.",
+          "images": [
+            {
+              "src": "assets/fossil/rdig3.webp",
+              "cap": "Зеркальный раскоп"
+            },
+            {
+              "src": "assets/fossil/rdig2.webp",
+              "cap": "Связанные находки"
+            }
+          ],
+          "thumb": "assets/fossil/rdig3-thumb.webp"
+        },
+        {
+          "title": "Долина и музей",
+          "text": "Для долины выбрал пиксельную графику. Связал раскопки с развитием музея — на выручку от билетов игрок открывает новые залы.",
+          "images": [
+            {
+              "src": "assets/fossil/valley-a-pixel.webp",
+              "cap": "Первый эскиз долины"
+            },
+            {
+              "src": "assets/fossil/show-museum.webp",
+              "cap": "Залы музея в игре"
+            }
+          ],
+          "thumb": "assets/fossil/valley-a-pixel-thumb.webp"
+        },
+        {
+          "title": "Адаптация экранов",
+          "text": "Перенёс кнопки под фото на телефоне. Проверил экран на 31 разрешении на двух языках. Всего игра прошла 152 автотеста.",
+          "images": [
+            {
+              "src": "assets/fossil/photo-desktop.webp",
+              "cap": "Общее фото на компьютере"
+            },
+            {
+              "src": "assets/fossil/photo-mobile.webp",
+              "cap": "Тот же экран на телефоне"
+            }
+          ],
+          "thumb": "assets/fossil/photo-desktop-thumb.webp"
+        }
+      ],
+      "compare": "Сравнить 2D и 3D"
+    }
+  },
+  "contact": {
+    "label": "11 — Контакты",
+    "title": "Обсудим",
+    "accent": "работу?",
+    "note": "Открыт к удалённой работе и проектному сотрудничеству. Пришлите вакансию или пару строк о проекте.",
+    "direct": [
+      {
+        "label": "Telegram",
+        "href": "https://t.me/ryzhkovmk",
+        "icon": "telegram"
+      },
+      {
+        "label": "WhatsApp",
+        "href": "https://wa.me/79996164756",
+        "icon": "whatsapp"
+      }
+    ],
+    "groups": [
+      {
+        "title": "nepropal",
+        "links": [
+          {
+            "label": "Instagram",
+            "href": "https://www.instagram.com/nepropal.official",
+            "icon": "instagram"
+          },
+          {
+            "label": "Telegram",
+            "href": "https://t.me/nepropal1",
+            "icon": "telegram"
+          },
+          {
+            "label": "Apple Music",
+            "href": "https://music.apple.com/ru/artist/nepropal/1871409032",
+            "icon": "apple"
+          },
+          {
+            "label": "Spotify",
+            "href": "https://open.spotify.com/artist/01ZDUW926uRPBwHc6TeQxI",
+            "icon": "spotify"
+          },
+          {
+            "label": "YouTube",
+            "href": "https://www.youtube.com/channel/UCQelI_saY8SZTUdBzhD8FMQ",
+            "icon": "youtube"
+          },
+          {
+            "label": "Yandex Music",
+            "href": "https://music.yandex.ru/artist/25299021",
+            "icon": "yandexmusic"
+          },
+          {
+            "label": "VK Music",
+            "href": "https://vk.com/al_artist.php?artist_id=nepropal_mtc2odg0mtkxoa",
+            "icon": "vk"
+          }
+        ]
+      },
+      {
+        "title": "The Blue Wanderer",
+        "links": [
+          {
+            "label": "Instagram",
+            "href": "https://www.instagram.com/thebluewanderer.world",
+            "icon": "instagram"
+          }
+        ]
+      },
+      {
+        "title": "Date Randomizer",
+        "links": [
+          {
+            "label": "Бот",
+            "href": "https://t.me/date_randomizer_bot",
+            "icon": "telegram"
+          },
+          {
+            "label": "Канал в Telegram",
+            "href": "https://t.me/date_randomizer",
+            "icon": "telegram"
+          },
+          {
+            "label": "Instagram",
+            "href": "https://www.instagram.com/date_randomizer",
+            "icon": "instagram"
+          }
+        ]
+      }
+    ]
+  },
+  "footer": {
+    "left": "© 2026 Михаил Рыжков",
+    "right": "RU / EN"
+  },
+  "mood": {
+    "label": "04 — Визуальный мир",
+    "title": "Как я тренирую насмотренность",
+    "note": "Собрал серию AI-этюдов, чтобы разобрать, как устроен кадр. Откройте любой из них — я покажу, на что смотрю.",
+    "items": [
+      {
+        "src": "assets/mono/shore.jpg",
+        "category": 1,
+        "title": "Масштаб",
+        "cap": "Масштаб волны становится понятен, когда замечаешь человека на берегу.",
+        "grid": "assets/mono/grid/shore.jpg"
+      },
+      {
+        "src": "assets/mono/veil.jpg",
+        "category": 3,
+        "title": "По ветру",
+        "cap": "По складкам вуали можно проследить, куда дует ветер.",
+        "grid": "assets/mono/grid/veil.jpg"
+      },
+      {
+        "src": "assets/mono/stone.jpg",
+        "category": 4,
+        "title": "Контраст",
+        "cap": "На пористом камне особенно заметно, как гладко металл отражает свет.",
+        "grid": "assets/mono/grid/stone.jpg"
+      },
+      {
+        "src": "assets/mono/stairs.jpg",
+        "category": 1,
+        "title": "Диагональ",
+        "cap": "Граница тени повторяет наклон лестницы. Между ними остаётся полоса света.",
+        "grid": "assets/mono/grid/stairs.jpg"
+      },
+      {
+        "src": "assets/mono/fold.jpg",
+        "category": 2,
+        "title": "Ритм",
+        "cap": "Чем ближе к центру, тем плотнее сходятся складки бумаги.",
+        "grid": "assets/mono/grid/fold.jpg"
+      },
+      {
+        "src": "assets/mono/mare.jpg",
+        "category": 3,
+        "title": "Выдержка",
+        "cap": "Глаз остаётся в фокусе, пока грива размывается в движении.",
+        "grid": "assets/mono/grid/mare.jpg"
+      },
+      {
+        "src": "assets/mono/glass.jpg",
+        "category": 2,
+        "title": "Преломление",
+        "cap": "Стекло делит лицо на полосы, но одного глаза хватает, чтобы поймать взгляд.",
+        "grid": "assets/mono/grid/glass.jpg"
+      },
+      {
+        "src": "assets/mono/fish.jpg",
+        "category": 2,
+        "title": "Изгиб",
+        "cap": "Линия спины продолжается в полупрозрачном хвосте и растворяется в темноте.",
+        "grid": "assets/mono/grid/fish.jpg"
+      },
+      {
+        "src": "assets/mono/leap.jpg",
+        "category": 3,
+        "title": "Прыжок",
+        "cap": "В кадре нет земли. По развороту пальто угадываешь высоту прыжка.",
+        "grid": "assets/mono/grid/leap.jpg"
+      },
+      {
+        "src": "assets/mono/ice.jpg",
+        "category": 4,
+        "title": "Глубина",
+        "cap": "Резкие и размытые пузырьки воздуха выдают толщину льда.",
+        "grid": "assets/mono/grid/ice.jpg"
+      },
+      {
+        "src": "assets/mono/birds.jpg",
+        "category": 1,
+        "title": "Силуэт",
+        "cap": "Светлый круг собирает разрозненные силуэты птиц в одну композицию.",
+        "grid": "assets/mono/grid/birds.jpg"
+      },
+      {
+        "src": "assets/mono/leaf.jpg",
+        "category": 4,
+        "title": "Макро",
+        "cap": "Вблизи прожилки листа похожи на русла рек, снятые с высоты.",
+        "grid": "assets/mono/grid/leaf.jpg"
+      }
+    ],
+    "filters": [
+      "Все",
+      "Свет",
+      "Форма",
+      "Движение",
+      "Фактура"
+    ],
+    "shuffle": "Перемешать"
+  },
+  "nepropal": {
+    "label": "06 — nepropal",
+    "title": "Музыка nepropal",
+    "text": "Я придумал образ ИИ-артиста, создаю музыку и оформляю релизы. За год треки nepropal набрали больше 14 млн прослушиваний. Для портфолио я сделал новую серию обложек. Каждая песня — кадр из чёрно-белого фильма.",
+    "photoCaption": "Персонаж nepropal · образ 01",
+    "statsTitle": "Год в цифрах",
+    "period": "01.12.2025 — 01.12.2026",
+    "total": {
+      "value": 14102425,
+      "label": "всего прослушиваний"
+    },
+    "daily": {
+      "value": 9705,
+      "label": "за последние сутки отчёта"
+    },
+    "over30": {
+      "value": 10914809,
+      "label": "слушали дольше 30 секунд"
+    },
+    "releases": {
+      "value": 11,
+      "label": "активных релизов"
+    },
+    "platforms": [
+      {
+        "name": "Yandex Music",
+        "value": 9712349,
+        "share": "68.9%"
+      },
+      {
+        "name": "VK Music",
+        "value": 4152566,
+        "share": "29.4%"
+      },
+      {
+        "name": "MTS Music",
+        "value": 147292,
+        "share": "1.0%"
+      },
+      {
+        "name": "Spotify",
+        "value": 65124,
+        "share": "0.5%"
+      },
+      {
+        "name": "Apple Music",
+        "value": 18879,
+        "share": "0.1%"
+      },
+      {
+        "name": "SberZvuk",
+        "value": 5724,
+        "share": "0.04%"
+      },
+      {
+        "name": "Odnoklassniki",
+        "value": 392,
+        "share": "0.003%"
+      },
+      {
+        "name": "Deezer",
+        "value": 99,
+        "share": "0.001%"
+      }
+    ],
+    "tracks": [
+      {
+        "title": "Небытие",
+        "src": "assets/audio/nebytie.mp3",
+        "plays": 5110885,
+        "cover": "assets/mono/nebytie.jpg"
+      },
+      {
+        "title": "Там где ты",
+        "src": "assets/audio/tam-gde-ty.mp3",
+        "plays": 4692446,
+        "cover": "assets/mono/tam-gde-ty.jpg"
+      },
+      {
+        "title": "Новый маршрут",
+        "src": "assets/audio/novyy-marshrut.mp3",
+        "plays": 2098264,
+        "cover": "assets/mono/novyy-marshrut.jpg"
+      },
+      {
+        "title": "Тянет",
+        "src": "assets/audio/tyanet.mp3",
+        "plays": 1210315,
+        "cover": "assets/mono/tyanet.jpg"
+      },
+      {
+        "title": "Не скучай",
+        "src": "assets/audio/ne-ne-skuchay.mp3",
+        "plays": null,
+        "cover": "assets/mono/ne-skuchay.jpg"
+      },
+      {
+        "title": "Маятник",
+        "src": "assets/audio/mayatnik.mp3",
+        "plays": null,
+        "cover": "assets/mono/mayatnik.jpg"
+      },
+      {
+        "title": "Наше лето",
+        "src": "assets/audio/nashe-leto.mp3",
+        "plays": null,
+        "cover": "assets/mono/nashe-leto.jpg"
+      },
+      {
+        "title": "Городские огни",
+        "src": "assets/audio/gorodskie-ogni.mp3",
+        "plays": null,
+        "cover": "assets/mono/gorodskie-ogni.jpg"
+      }
+    ],
+    "tracksTitle": "Треки",
+    "tracksNote": "45-секундные превью с релизных мастеров",
+    "linksTitle": "Слушать и следить",
+    "links": [
+      {
+        "label": "Instagram",
+        "href": "https://www.instagram.com/nepropal.official",
+        "icon": "instagram"
+      },
+      {
+        "label": "Telegram",
+        "href": "https://t.me/nepropal1",
+        "icon": "telegram"
+      },
+      {
+        "label": "Apple Music",
+        "href": "https://music.apple.com/ru/artist/nepropal/1871409032",
+        "icon": "apple"
+      },
+      {
+        "label": "Spotify",
+        "href": "https://open.spotify.com/artist/01ZDUW926uRPBwHc6TeQxI",
+        "icon": "spotify"
+      },
+      {
+        "label": "YouTube",
+        "href": "https://www.youtube.com/channel/UCQelI_saY8SZTUdBzhD8FMQ",
+        "icon": "youtube"
+      },
+      {
+        "label": "Yandex Music",
+        "href": "https://music.yandex.ru/artist/25299021",
+        "icon": "yandexmusic"
+      },
+      {
+        "label": "VK Music",
+        "href": "https://vk.com/al_artist.php?artist_id=nepropal_mtc2odg0mtkxoa",
+        "icon": "vk"
+      }
+    ],
+    "foundTitle": "Поиск по имени",
+    "foundText": "На музыкальных площадках я выпускаю треки под именем nepropal.",
+    "foundHref": "https://www.google.com/search?q=nepropal",
+    "videosTitle": "Сниппеты, которые я делал",
+    "videos": [
+      {
+        "src": "assets/video/snippet-1.mp4",
+        "ratio": "16/9",
+        "orientation": "horizontal"
+      },
+      {
+        "src": "assets/video/snippet-2.mp4",
+        "ratio": "9/16",
+        "orientation": "vertical"
+      },
+      {
+        "src": "assets/video/snippet-3.mp4",
+        "ratio": "16/9",
+        "orientation": "horizontal"
+      },
+      {
+        "src": "assets/video/snippet-4.mp4",
+        "ratio": "9/16",
+        "orientation": "vertical"
+      },
+      {
+        "src": "assets/video/snippet-5.mp4",
+        "ratio": "9/16",
+        "orientation": "vertical"
+      },
+      {
+        "src": "assets/video/snippet-6.mp4",
+        "ratio": "9/16",
+        "orientation": "vertical"
+      }
+    ],
+    "peaksTitle": "Самые популярные треки",
+    "peaksNote": "Прослушивания за год до 1 декабря 2026",
+    "peaks": [
+      {
+        "title": "Небытие",
+        "plays": 5110885,
+        "share": 100,
+        "cover": "assets/mono/nebytie.jpg"
+      },
+      {
+        "title": "Там где ты",
+        "plays": 4692446,
+        "share": 92,
+        "cover": "assets/mono/tam-gde-ty.jpg"
+      },
+      {
+        "title": "Новый маршрут",
+        "plays": 2098264,
+        "share": 41,
+        "cover": "assets/mono/novyy-marshrut.jpg"
+      },
+      {
+        "title": "Тянет",
+        "plays": 1210315,
+        "share": 24,
+        "cover": "assets/mono/tyanet.jpg"
+      }
+    ],
+    "playerTitle": "Обложки",
+    "playerHint": "45-секундные превью",
+    "prev": "Предыдущий",
+    "next": "Следующий",
+    "cover": "assets/img/nepropal-cover-main.webp",
+    "banner": "assets/img/nepropal-cover-banner.webp"
+  },
+  "qualities": {
+    "label": "10 — Мой подход",
+    "title": "Как я подхожу к проектам",
+    "items": [
+      {
+        "t": "Выбираю стиль",
+        "anchor": "#development",
+        "desc": "Сравниваю эскизы одной сцены. Для раскопок выбрал объёмный вариант, где тени подчёркивают форму костей.",
+        "project": "Fossil Loop",
+        "thumb": "assets/fossil/a-3d-thumb.webp"
+      },
+      {
+        "t": "Проверяю движение",
+        "anchor": "#tochka",
+        "desc": "Сопоставляю дубли и слежу за деталями. Как скользит блик по карте? Как двигаются нарисованные на ней герои?",
+        "project": "Точка Банк",
+        "thumb": "assets/img/tochka-03.webp"
+      },
+      {
+        "t": "Показываю процесс",
+        "anchor": "#motion",
+        "desc": "В двух видео показываю, как задаю свет и движение. Таймкоды ведут к промптам и настройкам модели.",
+        "project": "The Blue Wanderer",
+        "thumb": "assets/video/wanderer-01-full-poster.webp"
+      }
+    ]
+  },
+  "socials": {
+    "items": [
+      {
+        "name": "Mikhail Ryzhkov",
+        "handle": "@ryzhkovmk",
+        "href": "https://www.instagram.com/ryzhkovmk",
+        "image": "assets/img/plate-personal.webp",
+        "role": "Это я"
+      }
+    ]
+  },
+  "wanderer": {
+    "label": "08 — The Blue Wanderer",
+    "title": "The Blue Wanderer",
+    "text": "За первые 4,5 месяца мои короткие видео о природе набрали больше 20 млн просмотров. Я создаю их для зарубежной аудитории. Иногда весь кадр оживляет одно движение лепестка.",
+    "profile": {
+      "name": "The Blue Wanderer",
+      "handle": "@thebluewanderer.world",
+      "posts": "58",
+      "postsLabel": "постов",
+      "followers": "21,6 тыс.",
+      "followersLabel": "подписчиков",
+      "following": "16",
+      "followingLabel": "подписок",
+      "bio": [],
+      "stats": "21,6 тыс. подписчиков · 58 постов"
+    },
+    "generalTitle": "Аккаунт",
+    "general": [
+      {
+        "k": "20M+",
+        "v": "просмотров за всё время",
+        "accent": true
+      },
+      {
+        "k": "4,5 мес.",
+        "v": "с запуска",
+        "accent": false
+      },
+      {
+        "k": "21 600",
+        "v": "подписчиков",
+        "accent": false
+      },
+      {
+        "k": "Global",
+        "v": "зарубежная аудитория",
+        "accent": true
+      }
+    ],
+    "periodTitle": "Статистика за 90 дней",
+    "period": {
+      "days": 90,
+      "totals": [
+        {
+          "value": 10838992,
+          "label": "Просмотры"
+        },
+        {
+          "value": 9220,
+          "label": "Подписчики",
+          "signed": true,
+          "growth": {
+            "value": 67.3,
+            "label": "рост подписчиков за 90 дней"
+          }
+        },
+        {
+          "value": 58,
+          "label": "Рилсы",
+          "decimals": 1
+        }
+      ],
+      "columns": [
+        "Показатель",
+        "Всего",
+        "В среднем за неделю"
+      ]
+    },
+    "statsNote": "2 сентября — 1 декабря 2026",
+    "reelsTitle": "Последние рилсы",
+    "reelsNote": "Записи экрана · интерфейс Instagram · без звука",
+    "links": [
+      {
+        "label": "Instagram",
+        "href": "https://www.instagram.com/thebluewanderer.world",
+        "icon": "instagram"
+      }
+    ],
+    "videos": [
+      {
+        "src": "assets/video/wanderer-01-full.mp4"
+      },
+      {
+        "src": "assets/video/wanderer-02-full.mp4"
+      },
+      {
+        "src": "assets/video/wanderer-03-full.mp4"
+      },
+      {
+        "src": "assets/video/wanderer-04-full.mp4"
+      },
+      {
+        "src": "assets/video/wanderer-05-full.mp4"
+      }
+    ],
+    "figures": [
+      {
+        "k": "21,6 тыс.",
+        "v": "подписчиков"
+      },
+      {
+        "k": "58",
+        "v": "публикаций"
+      }
+    ],
+    "pillarsTitle": "Что внутри",
+    "pillars": [
+      "Промпты и сценарии кадра",
+      "Генерация изображений",
+      "Оживление видео"
+    ],
+    "edu": {
+      "label": "Разбор",
+      "title": "Как я оживляю кадр",
+      "text": "Для этих разборов я подключил Codex к After Effects через MCP. С его помощью написал сценарии, смонтировал ролики и сделал анимацию.",
+      "items": [
+        {
+          "src": "assets/video/tbw-lesson-01.mp4",
+          "cap": "Свет и движение",
+          "duration": 35.766,
+          "chapters": [
+            [
+              0,
+              "Свет на лепестках"
+            ],
+            [
+              11,
+              "Движение камеры"
+            ],
+            [
+              15,
+              "Промпт в ChatGPT"
+            ],
+            [
+              20,
+              "Ошибки генерации"
+            ],
+            [
+              25,
+              "Настройки Veo"
+            ]
+          ]
+        },
+        {
+          "src": "assets/video/tbw-lesson-02.mp4",
+          "cap": "От идеи до рилса",
+          "duration": 33.2,
+          "chapters": [
+            [
+              0,
+              "Поиск референса"
+            ],
+            [
+              6,
+              "Кадр в ChatGPT"
+            ],
+            [
+              11,
+              "Описание движения"
+            ],
+            [
+              14,
+              "Анимация в Veo"
+            ],
+            [
+              20,
+              "Апскейл в Topaz"
+            ]
+          ]
+        }
+      ]
+    },
+    "process": {
+      "title": "Как рождается кадр",
+      "steps": [
+        {
+          "t": "Свет и композиция",
+          "d": "Выбираю референс и создаю сцену, сохраняя свет и фактуру."
+        },
+        {
+          "t": "Движение",
+          "d": "Задаю скорость и направление. Из нескольких генераций выбираю самый естественный дубль."
+        },
+        {
+          "t": "Финальный кадр",
+          "d": "Убираю артефакты в Topaz и публикую ролик через Edits."
+        }
+      ]
+    }
+  },
+  "randomizer": {
+    "label": "09 — Рандомайзер свиданий",
+    "title": "Свидание наугад",
+    "text": "Я создал Telegram-бота и мини-приложение для пар. Вместо долгого выбора можно задать бюджет, место и настроение, а затем вытянуть идею из банки. Ботом пользуются около 50 человек.",
+    "stats": [
+      {
+        "k": "1 380",
+        "v": "идеи в банке",
+        "accent": true
+      },
+      {
+        "k": "2",
+        "v": "визуальные темы",
+        "accent": false
+      },
+      {
+        "k": "≈50",
+        "v": "пользователей"
+      },
+      {
+        "k": "Mini App",
+        "v": "Telegram-продукт",
+        "accent": true
+      }
+    ],
+    "screensTitle": "Как устроено приложение",
+    "featuresTitle": "Что умеет",
+    "features": [
+      "Вытянуть записку из банки",
+      "Фильтры по бюджету и формату",
+      "Свои идеи",
+      "История и удалённые",
+      "Зимний раздел с подарком"
+    ],
+    "screens": [
+      {
+        "src": "assets/img/randomizer/sunset.jpg",
+        "cap": "Банка"
+      },
+      {
+        "src": "assets/img/randomizer/filters.jpg",
+        "cap": "Фильтры"
+      },
+      {
+        "src": "assets/img/randomizer/note.jpg",
+        "cap": "Записка"
+      },
+      {
+        "src": "assets/img/randomizer/game.jpg",
+        "cap": "Игра"
+      },
+      {
+        "src": "assets/img/randomizer/mine.jpg",
+        "cap": "Мои идеи"
+      },
+      {
+        "src": "assets/img/randomizer/history.jpg",
+        "cap": "История"
+      },
+      {
+        "src": "assets/img/randomizer/winter.jpg",
+        "cap": "Зимняя тема"
+      },
+      {
+        "src": "assets/img/randomizer/gift.jpg",
+        "cap": "Подарок"
+      }
+    ],
+    "links": [
+      {
+        "label": "Открыть бота",
+        "href": "https://t.me/date_randomizer_bot",
+        "icon": "telegram",
+        "kind": "primary"
+      },
+      {
+        "label": "Канал проекта",
+        "href": "https://t.me/date_randomizer",
+        "icon": "telegram",
+        "kind": "secondary"
+      },
+      {
+        "label": "В браузере",
+        "href": "https://daterandomizer.github.io/date-randomizer/",
+        "icon": "web",
+        "kind": "ghost"
+      }
+    ],
+    "note": "Сам придумал сценарий и интерфейс. Код и 3D-сцену с банкой собрал с помощью ИИ.",
+    "steps": [
+      {
+        "screen": 1,
+        "t": "Выбрать бюджет",
+        "d": "Собрал фильтры по стоимости, месту и настроению. Сразу видно, сколько идей подходит паре."
+      },
+      {
+        "screen": 2,
+        "t": "Вытянуть идею",
+        "d": "Превратил случайный выбор в игру. Каждая записка из банки открывает сценарий свидания."
+      },
+      {
+        "screen": 5,
+        "t": "Вернуться к идее",
+        "d": "В истории можно найти прошлую записку и отметить свидание, которое уже состоялось."
+      }
+    ],
+    "stepsTitle": "Как это работает",
+    "chips": [
+      "1 380 идей",
+      "2 темы"
+    ],
+    "season": {
+      "title": "Зимняя тема",
+      "text": "С 18 ноября по 14 января автоматически включаются зимнее оформление и раздел с подарками."
+    },
+    "phones": [
+      {
+        "src": "assets/img/randomizer/sunset.jpg",
+        "theme": "Обычная тема"
+      },
+      {
+        "src": "assets/img/randomizer/winter.jpg",
+        "theme": "Новогодняя тема"
+      }
+    ],
+    "films": {
+      "title": "Как я продвигаю Date Randomizer",
+      "text": "В одних роликах показываю, как работает приложение. В других предлагаю паре сыграть прямо во время просмотра.",
+      "items": [
+        {
+          "cap": "Поймай цвет",
+          "src": "assets/shorts/date-1.mp4",
+          "seconds": 20
+        },
+        {
+          "cap": "Банка идей",
+          "src": "assets/shorts/date-2.mp4",
+          "seconds": 18
+        },
+        {
+          "cap": "Куда пойдём?",
+          "src": "assets/shorts/date-3.mp4",
+          "seconds": 16
+        },
+        {
+          "cap": "Три вечера дома",
+          "src": "assets/shorts/date-4.mp4",
+          "seconds": 20
+        }
+      ]
+    },
+    "access": "Для доступа через Telegram нужна подписка на канал.",
+    "all": "Все 8 экранов"
+  }
+}

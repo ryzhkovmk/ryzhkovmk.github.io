@@ -1,0 +1,847 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Михаил Рыжков — AI-креатор</title>
+    <meta
+      name="description"
+      content="Михаил Рыжков — AI-креатор. Видео, музыка, графический и веб-дизайн. nepropal, The Blue Wanderer, Date Randomizer и Fossil Loop."
+    />
+    <meta property="og:title" content="Mikhail Ryzhkov — AI creator" />
+    <link rel="canonical" href="https://daterandomizer.github.io/ryzhkov/" />
+    <meta property="og:url" content="https://daterandomizer.github.io/ryzhkov/" />
+    <meta property="og:image" content="https://daterandomizer.github.io/ryzhkov/assets/img/mono-preview.jpg" />
+    <meta property="og:image:alt" content="Михаил Рыжков — AI-креатор и контент-продюсер" />
+    <meta name="twitter:image" content="https://daterandomizer.github.io/ryzhkov/assets/img/mono-preview.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:description"
+      content="Mikhail Ryzhkov — AI creator working with video, music, graphic and web design."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#ffffff" />
+    <link rel="stylesheet" href="assets/css/mono.css?v=53c101733b9b" />
+    <link rel="stylesheet" href="assets/css/edition.css?v=be58b6c253a7" />
+    <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48" />
+    <link rel="icon" href="assets/graphic/favicon-mono11.png" type="image/png" sizes="32x32" />
+    <link rel="icon" href="assets/graphic/favicon-mono11.svg" type="image/svg+xml" sizes="any" />
+    <link rel="apple-touch-icon" href="apple-touch-icon.png" sizes="180x180" />
+  </head>
+  <body>
+    <div
+      id="pre"
+      aria-label="Загрузка"
+      role="progressbar"
+      aria-valuemin="0"
+      aria-valuemax="100"
+    >
+      <canvas aria-hidden="true"></canvas>
+      <div class="loadtop"><span>Mikhail Ryzhkov</span><strong>0%</strong></div>
+    </div>
+    <noscript
+      ><style>
+        #pre {
+          display: none;
+        }</style
+      ><a href="https://t.me/ryzhkovmk">Mikhail Ryzhkov · Telegram</a></noscript
+    >
+    <script src="assets/js/loader.js?v=26fd9d05bdc3"></script>
+    <header class="hdr" id="hdr">
+      <a class="brand" href="#top"
+        ><img src="assets/graphic/mark.svg" alt="" /><span
+          >Mikhail Ryzhkov</span
+        ></a
+      >
+      <div class="quick">
+        <a href="#about" data-i18n="nav.about"></a
+        ><a href="#work" data-i18n="nav.work"></a
+        ><a href="#skills" data-i18n="nav.skills"></a>
+      </div>
+      <div class="lang" role="group" aria-label="Language">
+        <button id="lang-en" aria-pressed="true">EN</button>
+        <button id="lang-ru" aria-pressed="false">RU</button>
+      </div>
+      <a class="talk" href="#contact"
+        ><span data-i18n="nav.contact"></span
+        ><svg
+          aria-hidden="true"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.7"
+          stroke-linejoin="round"
+        >
+          <rect x="2" y="4.5" width="20" height="15" rx="3" />
+          <path d="m3 6 9 7 9-7" /></svg
+      ></a>
+      <button
+        class="burger"
+        id="burger"
+        aria-controls="nav"
+        aria-expanded="false"
+        aria-label="Menu"
+      >
+        ≡
+      </button>
+      <nav id="nav" aria-label="Main">
+        <div class="nav-group">
+          <b class="meta" data-i18n="nav.author"></b>
+          <a href="#about" data-i18n="nav.about"></a>
+          <a href="#practice" data-i18n="nav.practice"></a>
+          <a href="#skills" data-i18n="nav.skills"></a>
+          <a href="#mood" data-i18n="nav.mood"></a>
+          <a href="#qualities" data-i18n="nav.qualities"></a>
+        </div>
+        <div class="nav-group nav-work">
+          <b class="meta" data-i18n="nav.projects"></b>
+          <a href="#work" data-i18n="nav.selected"></a>
+          <a href="#nepropal">nepropal</a>
+          <a href="#tochka" data-i18n="nav.tochka"></a>
+          <a href="#shorts" data-i18n="nav.shorts"></a>
+          <a href="#fossil-loop">Fossil Loop</a>
+          <a href="#wanderer">The Blue Wanderer</a>
+          <a href="#randomizer">Date Randomizer</a>
+        </div>
+        <div class="nav-group">
+          <b class="meta" data-i18n="nav.connect"></b>
+          <a href="#contact" data-i18n="nav.contact"></a>
+          <a href="#socials" data-i18n="nav.socials"></a>
+        </div>
+        <button id="fx" type="button" aria-pressed="false" aria-label="Звук">
+          <i></i><i></i><i></i><i></i><i></i><span>Звук</span>
+        </button>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero wrap" id="hero">
+        <aside id="sound-invite" hidden>
+          <div class="invite-row">
+            <span class="invite-eq" aria-hidden="true"
+              ><i></i><i></i><i></i><i></i><i></i
+            ></span>
+            <span id="invite-text"></span>
+            <button id="invite-on" type="button"></button>
+            <button id="invite-dismiss" type="button">
+              <svg
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+              >
+                <path d="M6 6l12 12M6 18 18 6" />
+              </svg>
+            </button>
+          </div>
+        </aside>
+        <div class="grid">
+          <div class="copy">
+            <p class="eyebrow meta"><i></i><span id="hero-eyebrow"></span></p>
+            <h1><span id="hero-title-1"></span> <em id="hero-title-2"></em></h1>
+            <p class="lead" id="hero-lead"></p>
+            <div id="hero-highlights"></div>
+            <div class="actions">
+              <a class="btn primary" href="#work"
+                ><span id="hero-cta"></span
+              ></a>
+              <a class="btn ghost" href="#about"
+                ><span id="hero-cta2"></span
+              ></a>
+            </div>
+          </div>
+          <div class="stage">
+            <div class="frame">
+              <img
+                fetchpriority="high"
+                id="hero-img"
+                src="assets/img/form2.webp"
+                alt=""
+              /><canvas tabindex="0" aria-label="3D"></canvas>
+            </div>
+            <div class="switch">
+              <button id="prev-shape" aria-label="Previous" type="button">
+                <svg viewBox="0 0 24 24">
+                  <path d="M20 12H4l7-7m-7 7 7 7" />
+                </svg></button
+              ><span aria-live="polite"><b id="shape-n">01</b> / 03</span
+              ><button id="next-shape" aria-label="Next" type="button">
+                <svg viewBox="0 0 24 24">
+                  <path d="M4 12h16l-7-7m7 7-7 7" />
+                </svg>
+              </button>
+            </div>
+            <div class="card">
+              <b id="hero-card-title"></b>
+              <p id="hero-card-text"></p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div class="strip" aria-hidden="true">
+        <div class="t" id="strip"></div>
+      </div>
+
+      <section class="sec on-paper about" id="about">
+        <div class="wrap">
+          <div class="head">
+            <span class="meta n" id="about-label"></span>
+            <h2 id="about-title"></h2>
+          </div>
+
+          <div class="about-grid">
+            <div class="shot" data-reveal>
+              <img loading="lazy" src="assets/mono/installation.jpg" alt="" />
+            </div>
+            <div class="text" data-reveal>
+              <p id="about-body"></p>
+              <p id="about-second"></p>
+              <p id="about-third"></p>
+              <p class="pullquote" id="about-quote"></p>
+            </div>
+          </div>
+          <div class="facts" id="facts" data-reveal></div>
+        </div>
+      </section>
+
+      <section class="sec practice" id="practice">
+        <div class="wrap">
+          <div class="head">
+            <span class="meta n" id="practice-label"></span>
+            <h2 id="practice-title"></h2>
+          </div>
+          <div class="frames" role="region" aria-labelledby="practice-title">
+            <div class="stills" aria-live="off">
+              <div class="still" data-pos="-4">
+                <img
+                  loading="lazy"
+                  decoding="async"
+                  src="assets/mono/grid/glass.jpg"
+                  alt=""
+                  draggable="false"
+                />
+              </div>
+              <div class="still" data-pos="-3">
+                <img
+                  loading="lazy"
+                  decoding="async"
+                  src="assets/mono/grid/stairs.jpg"
+                  alt=""
+                  draggable="false"
+                />
+              </div>
+              <div class="still" data-pos="-2">
+                <img
+                  loading="lazy"
+                  decoding="async"
+                  src="assets/mono/grid/fold.jpg"
+                  alt=""
+                  draggable="false"
+                />
+              </div>
+              <div class="still" data-pos="-1">
+                <img
+                  loading="lazy"
+                  decoding="async"
+                  src="assets/mono/grid/mare.jpg"
+                  alt=""
+                  draggable="false"
+                />
+              </div>
+              <div class="still" data-pos="0">
+                <img
+                  loading="lazy"
+                  decoding="async"
+                  src="assets/mono/grid/leap.jpg"
+                  alt=""
+                  draggable="false"
+                />
+              </div>
+              <div class="still" data-pos="1">
+                <img
+                  loading="lazy"
+                  decoding="async"
+                  src="assets/mono/grid/veil.jpg"
+                  alt=""
+                  draggable="false"
+                />
+              </div>
+              <div class="still" data-pos="2">
+                <img
+                  loading="lazy"
+                  decoding="async"
+                  src="assets/mono/grid/fish.jpg"
+                  alt=""
+                  draggable="false"
+                />
+              </div>
+              <div class="still" data-pos="3">
+                <img
+                  loading="lazy"
+                  decoding="async"
+                  src="assets/mono/grid/shore.jpg"
+                  alt=""
+                  draggable="false"
+                />
+              </div>
+              <div class="still" data-pos="4">
+                <img
+                  loading="lazy"
+                  decoding="async"
+                  src="assets/mono/grid/stone.jpg"
+                  alt=""
+                  draggable="false"
+                />
+              </div>
+            </div>
+            <div class="frame-controls">
+              <button type="button" class="frame-prev">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M15 5l-7 7 7 7" />
+                </svg>
+              </button>
+              <button type="button" class="frame-auto">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path class="pause" d="M8.5 5.5v13m7-13v13" />
+                  <path class="resume" d="M7.5 4.5L19 12 7.5 19.5Z" />
+                </svg>
+              </button>
+              <button type="button" class="frame-next">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M9 5l7 7-7 7" />
+                </svg>
+              </button>
+            </div>
+          </div>
+          <div class="practice-grid" id="practice-items"></div>
+        </div>
+      </section>
+
+      <section class="sec on-paper skills" id="skills">
+        <div class="wrap">
+          <div class="head">
+            <span class="meta n" id="skills-label"></span>
+            <h2 id="skills-title"></h2>
+          </div>
+          <div class="skills-grid" id="skills-groups"></div>
+        </div>
+      </section>
+
+      <section class="sec mood" id="mood">
+        <div class="wrap">
+          <div class="head">
+            <span class="meta n" id="mood-label"></span>
+            <h2 id="mood-title"></h2>
+            <p id="mood-note"></p>
+          </div>
+          <div class="mood-tools" id="mood-tools"></div>
+          <div class="mood-grid" id="mood-grid"></div>
+          <button
+            id="mood-more"
+            type="button"
+            aria-controls="mood-grid"
+            aria-expanded="false"
+          ></button>
+        </div>
+      </section>
+
+      <section class="sec work" id="work">
+        <div class="wrap">
+          <div class="head">
+            <span class="meta n" id="work-label"></span>
+            <h2 id="work-title"></h2>
+            <p id="work-sub"></p>
+          </div>
+          <div class="jump-links">
+            <a href="#tochka" data-i18n="nav.tochka"></a>
+            <a href="#shorts" data-i18n="nav.shorts"></a>
+            <a href="#fossil-loop">Fossil Loop</a>
+          </div>
+          <div class="work-grid" id="projects"></div>
+        </div>
+      </section>
+
+      <section class="sec nepro" id="nepropal">
+        <div class="wrap">
+          <div class="head">
+            <span class="meta n" id="np-label"></span>
+            <h2 id="np-title"></h2>
+            <p id="np-text"></p>
+          </div>
+          <div class="np-grid">
+            <figure class="np-photo" data-reveal>
+              <img
+                loading="lazy"
+                src="assets/img/nepropal-cover-poster.webp"
+                alt=""
+              />
+              <figcaption id="np-photo-cap"></figcaption>
+            </figure>
+            <div class="np-dash" data-reveal>
+              <div class="np-modes">
+                <button aria-controls="music" aria-pressed="true"></button
+                ><button
+                  aria-controls="analytics"
+                  aria-pressed="false"
+                ></button>
+              </div>
+              <div class="np-panels">
+                <div id="analytics" hidden>
+                  <div class="np-dash-head">
+                    <span id="np-stats-title"></span
+                    ><span id="np-period"></span>
+                  </div>
+                  <div class="np-stats" id="np-stats"></div>
+                  <div class="np-platforms" id="np-platforms"></div>
+                </div>
+                <div id="music" class="np-player">
+                  <div class="np-player-top">
+                    <button id="sleeve" type="button" aria-haspopup="dialog">
+                      <img loading="lazy" id="current-cover" alt="" />
+                      <svg
+                        aria-hidden="true"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="1.7"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      >
+                        <path d="M4 10V4h6m4 0h6v6M4 14v6h6m4 0h6v-6" />
+                      </svg>
+                    </button>
+                    <div class="np-deck">
+                      <div class="np-now">
+                        <button
+                          type="button"
+                          class="np-now-label"
+                          id="np-player-title"
+                          aria-haspopup="dialog"
+                        ></button
+                        ><b id="np-track-name">—</b
+                        ><span id="np-player-hint"></span>
+                      </div>
+                      <div class="np-seek">
+                        <div
+                          class="np-progress"
+                          id="np-progress"
+                          tabindex="0"
+                          role="slider"
+                          aria-label="Seek"
+                          aria-valuemin="0"
+                          aria-valuemax="100"
+                          aria-valuenow="0"
+                        >
+                          <i></i>
+                        </div>
+                        <div class="np-times">
+                          <span id="np-cur">0:00</span
+                          ><span id="np-dur">0:00</span>
+                        </div>
+                      </div>
+                      <div class="np-controls">
+                        <button
+                          id="np-prev"
+                          type="button"
+                          aria-label="Previous"
+                        >
+                          ⏮
+                        </button>
+                        <button
+                          id="np-play"
+                          class="big"
+                          type="button"
+                          aria-label="Play"
+                        >
+                          ▶
+                        </button>
+                        <button id="np-next" type="button" aria-label="Next">
+                          ⏭
+                        </button>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="np-list" id="np-list"></div>
+                  <audio id="np-audio" preload="none"></audio>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="np-peaks-wrap" data-reveal>
+            <div class="np-sub">
+              <h3 id="np-peaks-title"></h3>
+              <span id="np-peaks-note"></span>
+            </div>
+            <div class="np-peaks" id="np-peaks"></div>
+          </div>
+          <div class="np-videos" id="np-videos" data-reveal></div>
+          <div class="np-foot" data-reveal>
+            <div class="np-links">
+              <h4 id="np-links-title"></h4>
+              <div id="np-links"></div>
+            </div>
+            <div class="np-found">
+              <h4 id="np-found-title"></h4>
+              <p id="np-found-text"></p>
+              <a id="np-found-link" target="_blank" rel="noopener"></a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="sec"
+        id="showcase"
+        aria-labelledby="tk-title shorts-title game-title"
+      >
+        <div class="wrap">
+          <div class="tk" id="tochka" data-reveal>
+            <div class="tk-head">
+              <span class="meta" data-i18n="nav.showcase"></span>
+              <h3 id="tk-title"></h3>
+              <p id="tk-note"></p>
+            </div>
+            <p class="tk-process" id="tk-process"></p>
+            <div class="tk-row" id="tk-row"></div>
+          </div>
+          <article id="shorts" class="spotlight" aria-labelledby="shorts-title">
+            <div class="spot-copy">
+              <h3 id="shorts-title"></h3>
+              <div
+                id="film-choices"
+                role="group"
+                aria-labelledby="shorts-title"
+              ></div>
+              <button type="button" class="film-audio"></button>
+              <p id="shorts-text" aria-live="polite"></p>
+            </div>
+            <div class="reel-stage">
+              <div class="film-strip" id="shorts-list"></div>
+            </div>
+          </article>
+          <article
+            id="fossil-loop"
+            class="spotlight"
+            aria-labelledby="game-title"
+          >
+            <div class="spot-copy">
+              <span class="meta" id="game-label"></span>
+              <h3 id="game-title"></h3>
+              <p id="game-lead"></p>
+              <p id="game-detail"></p>
+              <dl class="game-scope" id="game-scope"></dl>
+            </div>
+            <button
+              type="button"
+              class="film-tile"
+              id="game-film"
+              aria-haspopup="dialog"
+            ></button>
+            <div class="game-process" id="development">
+              <h4 id="game-process-title"></h4>
+              <ol id="game-steps"></ol>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="sec wanderer" id="wanderer">
+        <div class="wrap">
+          <div class="wd-mag">
+            <div class="wd-mag-copy">
+              <span class="meta n" id="wd-label"></span>
+              <h2 id="wd-title"></h2>
+              <p class="wd-stand" id="wd-text"></p>
+              <div class="wd-rule"></div>
+              <div class="wd-mag-meta" id="wd-figures"></div>
+              <div class="wd-band">
+                <div class="wd-band-head">
+                  <h3 id="wd-period-title"></h3>
+                  <span id="wd-note"></span>
+                </div>
+                <table
+                  id="wd-period"
+                  aria-labelledby="wd-period-title"
+                  aria-describedby="wd-note"
+                >
+                  <thead>
+                    <tr></tr>
+                  </thead>
+                  <tbody></tbody>
+                </table>
+              </div>
+            </div>
+
+            <div class="wd-mag-visual">
+              <div class="wd-device-wrap">
+                <figure class="wd-device">
+                  <span class="wd-island" aria-hidden="true"></span>
+                  <div class="wd-device-screen">
+                    <video
+                      id="wd-player"
+                      muted
+                      loop
+                      playsinline
+                      preload="none"
+                    ></video>
+                    <span class="wd-glare" aria-hidden="true"></span>
+                    <button
+                      class="wd-play"
+                      id="wd-play"
+                      type="button"
+                      aria-label="Play"
+                    >
+                      ▶
+                    </button>
+                    <span class="wd-live" id="wd-counter">01 / 05</span>
+                  </div>
+                </figure>
+                <div class="wd-thumbs" id="wd-thumbs"></div>
+              </div>
+              <p class="wd-caption">
+                Записи экрана · интерфейс Instagram · без звука
+              </p>
+            </div>
+
+            <aside class="wd-profile">
+              <div class="wd-process">
+                <h4 id="wd-process-title"></h4>
+                <ol id="wd-process"></ol>
+              </div>
+              <a
+                class="wd-profile-link"
+                id="wd-link"
+                target="_blank"
+                rel="noopener"
+              ></a>
+            </aside>
+          </div>
+
+          <div
+            class="wd-edu"
+            id="motion"
+            role="region"
+            aria-labelledby="wd-edu-title"
+          >
+            <div class="lesson-heading">
+              <h3 id="wd-edu-title"></h3>
+              <p id="wd-edu-text"></p>
+            </div>
+            <div id="wd-edu-videos"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="sec randomizer" id="randomizer">
+        <div class="rz-bg" aria-hidden="true">
+          <span class="rz-orb rz-orb-1"></span>
+          <span class="rz-orb rz-orb-2"></span>
+          <span class="rz-orb rz-orb-3"></span>
+          <span class="rz-heart rz-heart-1">♥</span>
+          <span class="rz-heart rz-heart-2">♥</span>
+          <span class="rz-heart rz-heart-3">♥</span>
+        </div>
+        <div class="wrap">
+          <div class="rz-hero">
+            <div class="rz-copy">
+              <span class="meta n" id="rz-label"></span>
+              <h2 id="rz-title"></h2>
+              <p id="rz-text"></p>
+              <div id="rz-highlights"></div>
+              <div class="rz-links" id="rz-links"></div>
+
+              <p id="rz-access"></p>
+            </div>
+
+            <div class="rz-devices">
+              <div class="rz-device-col">
+                <figure class="rz-phone rz-phone-pink">
+                  <span class="rz-speaker" aria-hidden="true"></span>
+                  <span class="rz-btn rz-btn-1" aria-hidden="true"></span>
+                  <span class="rz-btn rz-btn-2" aria-hidden="true"></span>
+                  <div class="rz-screen-wrap">
+                    <img
+                      id="rz-screen"
+                      loading="lazy"
+                      src="assets/img/randomizer/sunset.jpg"
+                      alt=""
+                    />
+                    <span class="rz-glare" aria-hidden="true"></span>
+                  </div>
+                </figure>
+                <span class="rz-theme" id="rz-theme-1"></span>
+              </div>
+
+              <div class="rz-device-col">
+                <figure class="rz-phone rz-phone-xmas">
+                  <span class="rz-speaker" aria-hidden="true"></span>
+                  <span class="rz-btn rz-btn-1" aria-hidden="true"></span>
+                  <span class="rz-btn rz-btn-2" aria-hidden="true"></span>
+                  <div class="rz-screen-wrap">
+                    <img
+                      loading="lazy"
+                      src="assets/img/randomizer/winter.jpg"
+                      alt=""
+                    />
+                    <span class="rz-glare" aria-hidden="true"></span>
+                  </div>
+                </figure>
+                <span class="rz-theme" id="rz-theme-2"></span>
+                <p id="rz-season-text"></p>
+              </div>
+            </div>
+          </div>
+
+          <div class="rz-gallery" id="interface">
+            <div class="rz-gallery-head">
+              <h3 id="rz-screens-title"></h3>
+              <button id="rz-all" type="button" aria-haspopup="dialog"></button>
+            </div>
+            <div id="rz-thumbs" class="rz-story"></div>
+          </div>
+          <article
+            id="date-films"
+            class="spotlight"
+            aria-labelledby="date-films-title"
+          >
+            <div class="spot-copy">
+              <h3 id="date-films-title"></h3>
+              <p id="date-films-text"></p>
+              <button type="button" class="film-audio"></button>
+            </div>
+            <div class="film-strip" id="date-films-list"></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="sec qualities" id="qualities">
+        <div class="wrap">
+          <div class="head">
+            <span class="meta n" id="q-label"></span>
+            <h2 id="q-title"></h2>
+          </div>
+          <div class="q-grid" id="q-items"></div>
+        </div>
+      </section>
+
+      <section class="contact" id="contact">
+        <div class="wrap">
+          <div class="contact-end">
+            <div>
+              <p class="meta" id="contact-label"></p>
+              <h2>
+                <span id="contact-title"></span> <em id="contact-accent"></em>
+              </h2>
+              <p id="contact-note"></p>
+              <div class="direct" id="direct"></div>
+            </div>
+            <a id="socials" class="personal" target="_blank" rel="noopener">
+              <img loading="lazy" alt="" />
+              <span><b></b><small></small></span>
+            </a>
+          </div>
+          <div class="groups" id="groups"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="foot">
+      <span id="foot-left"></span>
+      <span id="foot-right"></span>
+    </footer>
+
+    <audio id="ambient" loop preload="none"></audio>
+    <dialog id="gallery" aria-labelledby="gallery-caption">
+      <button type="button" id="exit" aria-label="Close">×</button>
+      <div id="media"></div>
+      <div class="browse">
+        <button id="earlier">←</button
+        ><span id="gallery-caption" aria-live="polite"></span
+        ><button id="later">→</button>
+      </div>
+    </dialog>
+    <aside id="dock" hidden>
+      <button id="rejoin">
+        <img loading="lazy" alt="" /><span
+          ><b></b><small>nepropal</small></span
+        ></button
+      ><button data-key="prev"></button><button data-key="play"></button
+      ><button data-key="next"></button
+      ><button id="stop" aria-label="Close">×</button
+      ><input
+        id="seek"
+        type="range"
+        min="0"
+        max="1000"
+        value="0"
+        aria-label="Seek"
+      />
+    </aside>
+    <div class="prog">
+      <button
+        type="button"
+        class="buddy"
+        aria-expanded="false"
+        aria-controls="buddy-note"
+      >
+        <svg
+          viewBox="0 0 76 64"
+          aria-hidden="true"
+          fill="#060606"
+          stroke="#fff"
+          stroke-width="1.7"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <g class="pet-tail" fill="none">
+            <path d="M47 48Q71 53 68 31Q68 25 73 24" stroke-width="10" />
+            <path
+              d="M47 48Q71 53 68 31Q68 25 73 24"
+              stroke="#060606"
+              stroke-width="6.6"
+            />
+          </g>
+          <path d="M12 52C13 30 55 27 59 49Q60 52 54 52Z" />
+          <g class="pet-head">
+            <path
+              d="M10 24L12 6Q12 1 16 4L27 13Q34 11 42 13L53 4Q57 1 57 7L59 24C67 42 54 48 34 48C13 48 2 41 10 24Z"
+            />
+            <path
+              d="M28 18L31 21L34 17L37 21L40 18"
+              fill="none"
+              stroke-width="2"
+            />
+            <g class="blink" stroke="none">
+              <g fill="#fff">
+                <ellipse cx="22" cy="31" rx="7.5" ry="7.8" />
+                <ellipse cx="46" cy="31" rx="7.5" ry="7.8" />
+              </g>
+              <g class="gaze">
+                <ellipse cx="22" cy="31" rx="3.7" ry="5.1" />
+                <ellipse cx="46" cy="31" rx="3.7" ry="5.1" />
+              </g>
+            </g>
+            <path d="M30 38Q32 41 34 37Q36 41 38 38" fill="none" />
+          </g>
+          <path d="M14 50C15 43 26 43 26 50V54C26 62 13 61 14 54Z" />
+          <path
+            class="pet-paw"
+            d="M42 50C42 43 53 43 54 50V54C55 61 42 62 42 54Z"
+          />
+        </svg>
+        <b>00</b><span>/ 11</span>
+      </button>
+      <div id="buddy-note" role="status"></div>
+      <span id="pixel-hello" role="status"></span>
+    </div>
+    <script src="assets/js/content.js?v=8499decd1d6d" defer></script>
+    <script src="assets/js/site.js?v=99d7b2a7e5df" defer></script>
+    <script src="assets/js/enhance.js?v=119d7a4fe509" defer></script>
+    <script defer src="assets/js/sculpture.js?v=04dac48ecde9"></script>
+  </body>
+</html>
